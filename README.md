@@ -41,4 +41,4 @@ A Wazuh manager monitoring a separate Debian machine over a real LAN. An Nmap an
 
 ## Education
 
-Licence in Networks and Systems Engineering, Faculté des Sciences de Sfax, mention Très Bien
+Licence in Networks and Systems Engineering, Faculty of Sciences of Sfax
