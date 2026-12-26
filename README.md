@@ -1,4 +1,4 @@
-# Aziz (medAziz-ich)
+15# Aziz (medAziz-ich)
 
 Network and systems engineering graduate in Tunisia, seeking a first SOC / NOC role, with a longer-term path into penetration testing. Networks and Linux are my strongest areas.
 
@@ -21,4 +21,5 @@ Network and systems engineering graduate in Tunisia, seeking a first SOC / NOC r
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ichaoui-med-%20aziz)
+- [LinkedIn](https://www.linkedin.com/in/ichaoui-med-aziz)
+- Email: [ichaouimohamdaziz@gmail.com](mailto:ichaouimohamdaziz@gmail.com)
